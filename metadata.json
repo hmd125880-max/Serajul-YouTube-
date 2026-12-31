@@ -1,0 +1,6 @@
+{
+  "name": "Sirajul YouTube",
+  "description": "বাংলা ভাষায় একটি আধুনিক ইউটিউব স্টাইল ভিডিও অ্যাপ — হোম, শর্টস, সাবস্ক্রিপশন, ভিডিও আপলোড, প্রোফাইল ও সেটিংসসহ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
